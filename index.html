@@ -63,11 +63,11 @@ h1 span{display:block;font-family:Plex,monospace;font-weight:600;font-size:.3em;
 .ficha{background:var(--branco);border:1px solid var(--linha);border-radius:16px;box-shadow:0 14px 34px rgba(22,32,58,.08);overflow:hidden}
 .ficha-h{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:center;padding:14px 22px;background:var(--tinta);color:var(--branco)}
 .ficha-h .mono{font-size:12px}
-.grid3{display:grid;grid-template-columns:1fr 1fr}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr)}
 .cel{display:block;padding:22px 24px;color:inherit;text-decoration:none;transition:background .2s}
 .cel:hover{background:#F3ECDD}
 .cel+.cel{border-top:1px dashed var(--linha)}
-.cel:last-child{border-left:1px dashed var(--linha)}
+.cel+.cel:not(:nth-child(2)){border-left:1px dashed var(--linha)}
 .cel.destaque{grid-column:1/-1;padding:28px 24px 24px}
 .num{white-space:nowrap;font-family:Fraunces,serif;font-weight:800;font-size:clamp(30px,2.8vw,40px);line-height:1;color:var(--azul2)}
 .destaque .num{font-size:clamp(52px,5.4vw,76px)}
@@ -128,7 +128,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (max-width:900px){
  .tela{min-height:auto;padding:44px 0}
  .hero .wrap,.publico .wrap,.preparo .wrap,.contato .wrap{grid-template-columns:1fr;gap:28px}
- .grid3{grid-template-columns:1fr 1fr}.cel{padding:18px}
+ .grid3{grid-template-columns:repeat(3,1fr)}.cel{padding:14px 10px}.cel p{font-size:13px}
  .eps,.selos{grid-template-columns:1fr}
  .mgrid{grid-template-columns:1fr 1fr}
  .carimbo{left:auto;right:-6px;bottom:-14px;width:120px;height:120px}.carimbo b{font-size:26px}
@@ -156,7 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .mgrid{grid-template-columns:1fr 1fr;gap:10px}.mc{padding:14px}.mc h3{font-size:18px}.mc p{font-size:14px}.mc ul{display:none}.mc .ic{font-size:22px}
  .formatos{gap:8px;font-size:14px}
  .foto3{display:none}
- .grid3 .num{font-size:28px}.destaque .num{font-size:44px}
+ .grid3 .num{font-size:21px}.destaque .num{font-size:44px}
 }
 </style>
 </head>
@@ -195,7 +195,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="grid3">
       <a class="cel destaque" href="https://www.youtube.com/@receitasdeminuto" target="_blank" rel="noopener"><div class="num">1,07 mi</div><p>inscritos no YouTube, a casa do Cozinha Básica <span class="ir">↗</span></p></a>
       <a class="cel" href="https://www.instagram.com/receitasdeminuto/" target="_blank" rel="noopener"><div class="num">198 mil</div><p>seguidores no Instagram <span class="ir">↗</span></p></a>
-      <a class="cel" href="https://www.tiktok.com/@receitasdeminuto" target="_blank" rel="noopener"><div class="num">6,4 mil</div><p>seguidores no TikTok, com 85,6 mil curtidas <span class="ir">↗</span></p></a>
+      <a class="cel" href="https://br.pinterest.com/receitasdeminuto/" target="_blank" rel="noopener"><div class="num">118,4 mil</div><p>seguidores no Pinterest <span class="ir">↗</span></p></a>
+      <a class="cel" href="https://www.tiktok.com/@receitasdeminuto" target="_blank" rel="noopener"><div class="num">6,4 mil</div><p>no TikTok <span class="ir">↗</span></p></a>
     </div>
   </div>
 </div></section>
